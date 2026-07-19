@@ -1,0 +1,22 @@
+LIAM CHEN
+Perth, WA | liam.chen@email.example | Australian citizen
+
+PROFILE
+Recent data science graduate seeking a first full-time analytics role.
+
+EXPERIENCE
+
+Casual Retail Assistant, HomeGoods Warehouse | 2023 - present
+- Rostered team member, occasional stock reporting in Excel
+
+Capstone Project, Murdoch University | 2025
+- Analysed public transport patronage data for the unit capstone using
+  Python (pandas, matplotlib) and presented findings to teaching staff
+- Built a small Streamlit app visualising route-level trends
+
+EDUCATION
+Bachelor of Science (Data Science), Murdoch University, 2025
+
+SKILLS
+Python, pandas, matplotlib, SQL (coursework), Excel, Streamlit, R (basic),
+Tableau (coursework)

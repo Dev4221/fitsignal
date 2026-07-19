@@ -1,0 +1,31 @@
+PRIYA SHARMA
+Perth, WA | priya.sharma@email.example | Full Australian working rights
+
+PROFILE
+Data analyst with three years of experience turning operational data into
+reporting that teams actually use. Comfortable owning the full path from
+messy source data to a published dashboard.
+
+EXPERIENCE
+
+Data Analyst, Westport Logistics (Perth) | Feb 2024 - present
+- Built and maintain 14 Power BI reports covering fleet utilisation and
+  depot performance, using DAX measures and a shared tabular model
+- Wrote SQL against SQL Server to reconcile fuel card transactions,
+  cutting month-end close time from 4 days to 1.5 days
+- Present monthly performance packs to depot managers and the ops GM
+
+Reporting Analyst, Coastal Health Group (Perth) | Jan 2022 - Jan 2024
+- Produced weekly bed occupancy and staffing reports in Excel and Power BI
+- Migrated 20+ legacy Excel reports into a governed Power BI workspace
+- Documented data definitions with clinical admin staff
+
+EDUCATION
+Bachelor of Commerce (Business Analytics), Curtin University, 2021
+
+SKILLS
+SQL, Power BI, DAX, Power Query, Excel, Python (pandas, basic), Git,
+stakeholder presentation
+
+CERTIFICATIONS
+PL-300 exam scheduled September 2026

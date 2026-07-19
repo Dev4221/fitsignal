@@ -1,0 +1,12 @@
+[
+  {"candidate_id": "sample_analyst", "job_id": "sample-0001", "expected_tier": "apply_now",
+   "rationale": "Mid analyst with SQL, Power BI, Excel evidenced; all must-haves present"},
+  {"candidate_id": "sample_analyst", "job_id": "sample-0002", "expected_tier": "skip",
+   "rationale": "Senior DE role needs 5+ yrs engineering, dbt, Airflow; analyst lacks these"},
+  {"candidate_id": "sample_analyst", "job_id": "sample-0004", "expected_tier": "stretch",
+   "rationale": "BI dev fit is strong but SSIS gap and PL-300 unfinished"},
+  {"candidate_id": "sample_graduate", "job_id": "sample-0006", "expected_tier": "apply_now",
+   "rationale": "Recent grad with analytics coursework matches grad program exactly"},
+  {"candidate_id": "sample_graduate", "job_id": "sample-0012", "expected_tier": "skip",
+   "rationale": "Senior consultant role needs 5+ yrs and PL-300; graduate has neither"}
+]

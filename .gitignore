@@ -1,0 +1,8 @@
+.env
+data/fitsignal.db
+data/raw/
+data/ivi/*.xlsx
+__pycache__/
+.venv/
+# never commit real resumes
+data/private/
